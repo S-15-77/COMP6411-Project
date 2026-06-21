@@ -1,0 +1,1 @@
+docker build -t project /Users/santhosh/Desktop/cspl/project && docker run --rm project
