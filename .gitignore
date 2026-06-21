@@ -1,1 +1,9 @@
+# Claude internal
 CLAUDE.md
+.claude/
+
+# Erlang compiled output
+*.beam
+erl_crash.dump
+
+
